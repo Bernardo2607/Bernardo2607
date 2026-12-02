@@ -1,52 +1,68 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=3A86FF,00F5C4&height=200&section=header&text=Bernardo%20Marques&fontSize=50&fontColor=ffffff&fontAlignY=35&desc=Desenvolvedor%20Python%20%7C%20Ciberseguran%C3%A7a%20%7C%20IA&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:454C86,100:8589EF&height=190&section=header&text=☾%20Bernardo%20Marques&fontSize=43&fontColor=E9E6FF&fontAlignY=38&desc=Tecnologia%20%20✦%20%20Criatividade%20%20✦%20%20Aprendizado&descAlignY=60&descSize=14&animation=fadeIn" width="100%"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00F5C4&center=true&vCenter=true&width=500&height=45&lines=Desenvolvedor+Python+autodidata+%F0%9F%90%8D;Medalhista+ol%C3%ADmpico+%F0%9F%A5%88;Focado+em+Ciberseguran%C3%A7a+%F0%9F%94%90;Sempre+aprendendo%2C+sempre+construindo+%E2%9C%A8" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=17&pause=1800&color=B8B9F5&center=true&vCenter=true&width=600&height=45&lines=Estudante+de+tecnologia+%E2%9C%A6;Aprendendo+Python+%F0%9F%90%8D;Explorando+Ciberseguran%C3%A7a+e+IA;Transformando+curiosidade+em+projetos" alt="Typing SVG"/>
+
+<br/>
+
+**Olá! Seja bem-vindo ao meu espaço.**
+
+Sou Bernardo, estudante e entusiasta de tecnologia. Tenho interesse em programação, cibersegurança e inteligência artificial. Gosto de aprender na prática, explorar ideias e transformar curiosidade em projetos.
+
+🏅 Medalhista em olimpíadas escolares.
+
+<br/>
+
+---
+
+## ☾ Sobre mim
+
+- 🐍 Estudando Python e desenvolvimento de software.
+- 🔐 Explorando o universo da cibersegurança.
+- ✦ Interessado em inteligência artificial e tecnologia.
+- 🎨 Gosto de unir criatividade e lógica na criação de projetos.
+- 📚 Sempre buscando aprender algo novo.
+
+---
+
+## ✦ Onde me encontrar
+
+<a href="https://bernardostack.github.io">
+  <img src="https://img.shields.io/badge/Meu%20Portf%C3%B3lio-454C86?style=for-the-badge&logoColor=E9E6FF" />
+</a>
+<a href="https://github.com/Bernardo2607">
+  <img src="https://img.shields.io/badge/GitHub-262741?style=for-the-badge&logo=github&logoColor=E9E6FF" />
+</a>
+
+---
+
+## ⚙️ Tecnologias e ferramentas
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-454C86?style=for-the-badge&logo=python&logoColor=E9E6FF)
+![Linux](https://img.shields.io/badge/Linux-454C86?style=for-the-badge&logo=linux&logoColor=E9E6FF)
+![GitHub](https://img.shields.io/badge/GitHub-454C86?style=for-the-badge&logo=github&logoColor=E9E6FF)
+![Canva](https://img.shields.io/badge/Canva-454C86?style=for-the-badge&logo=canva&logoColor=E9E6FF)
+
+</div>
+
+---
+
+## ✧ Minha atividade no GitHub
+
+<div align="center">
+
+<img src="https://github-readme-stats.shion.dev/api?username=Bernardo2607&hide_border=true&bg_color=17182B&title_color=8589EF&text_color=D5D3EF&icon_color=B8B9F5" height="165"/>
+
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Bernardo2607&layout=compact&hide_border=true&bg_color=17182B&title_color=8589EF&text_color=D5D3EF" height="165"/>
 
 <br/><br/>
 
----
-
-### 🌐 Portfólio
-
-<a href="https://bernardostack.github.io" target="_blank">
-  <img src="https://img.shields.io/badge/-%E2%9C%A6%20%20bernardostack.github.io%20%20%E2%9C%A6-0d1117?style=for-the-badge&logoColor=white" height="36"/>
-</a>
-
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/Acessar%20Portf%C3%B3lio%20%E2%86%97-3A86FF?style=flat-square&logoColor=white)](https://bernardostack.github.io)
-&nbsp;
-[![GitHub](https://img.shields.io/badge/Ver%20Projetos%20%E2%86%97-00F5C4?style=flat-square&logoColor=black)](https://github.com/Bernardo2607)
-
----
-
-## 💻 Tech Stack
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white)
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.shion.dev/api?username=Bernardo2607&theme=dark&hide_border=false&include_all_commits=true&count_private=false" height="165"/>
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Bernardo2607&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" height="165"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=Bernardo2607&theme=dark&hide_border=false"/>
+<img src="https://streak-stats.demolab.com/?user=Bernardo2607&background=17182B&ring=8589EF&fire=E6DEFF&currStreakLabel=B8B9F5&sideLabels=B8B9F5&sideNums=E6DEFF&dates=8589A9&hide_border=true"/>
 
 </div>
 
@@ -54,10 +70,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=3A86FF,00F5C4&height=100&section=footer&animation=fadeIn" width="100%"/>
+✦ *Construindo, aprendendo e descobrindo novas possibilidades.* ✦
 
-[![](https://komarev.com/ghpvc/?username=Bernardo2607&icon=4&color=3A86FF)](https://visitcount.itsvg.in)
+<img src="https://komarev.com/ghpvc/?username=Bernardo2607&color=777FE0&style=flat-square&label=VISITAS"/>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) — enhanced by BM.dev -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8589EF,100:454C86&height=100&section=footer" width="100%"/>
 
 </div>
